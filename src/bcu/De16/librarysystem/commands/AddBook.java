@@ -27,7 +27,7 @@ public class AddBook implements  Command {
     	}
         Book book = new Book(++maxId, title, author, publicationYear);
         library.addBook(book);
-        System.out.println("Book #" + book.getId() + " added.");
+        System.out.println("Book #" + book.getId() + " added."); //updated
     }
 }
  
